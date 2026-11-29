@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 7882b99a4e15aa041826bf60d50be1d4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8001225921626287873
+    second: ugh_transparent_0
+  - first:
+      213: 339893652384546404
+    second: ugh_transparent_1
+  - first:
+      213: 7366324096163496538
+    second: ugh_transparent_2
+  - first:
+      213: 2013389566750671249
+    second: ugh_transparent_3
+  - first:
+      213: 1962360624769285295
+    second: ugh_transparent_4
+  - first:
+      213: 8303460793743890280
+    second: ugh_transparent_5
+  - first:
+      213: -1835061652307253237
+    second: ugh_transparent_6
+  - first:
+      213: -107109815779682620
+    second: ugh_transparent_7
+  - first:
+      213: 4193215770455992205
+    second: ugh_transparent_8
+  - first:
+      213: 5300489873007666150
+    second: ugh_transparent_9
+  - first:
+      213: 159895267362635972
+    second: ugh_transparent_10
+  - first:
+      213: -5381516357145029896
+    second: ugh_transparent_11
+  - first:
+      213: 6832791316949833200
+    second: ugh_transparent_12
+  - first:
+      213: -2062243037109062283
+    second: ugh_transparent_13
+  - first:
+      213: 1463379004832426408
+    second: ugh_transparent_14
+  - first:
+      213: -4698129612515045195
+    second: ugh_transparent_15
+  - first:
+      213: -7887660620273668125
+    second: ugh_transparent_16
+  - first:
+      213: -2810329603806802285
+    second: ugh_transparent_17
+  - first:
+      213: -1365184609676516739
+    second: ugh_transparent_18
+  - first:
+      213: -3907759210113338526
+    second: ugh_transparent_19
+  - first:
+      213: -2365653254449252250
+    second: ugh_transparent_20
+  - first:
+      213: 8797685931594935295
+    second: ugh_transparent_21
+  - first:
+      213: -7303033131954436597
+    second: ugh_transparent_22
+  - first:
+      213: -3792887502401614012
+    second: ugh_transparent_23
+  - first:
+      213: -6581678549152071126
+    second: ugh_transparent_24
+  - first:
+      213: -6868187570140855187
+    second: ugh_transparent_25
+  - first:
+      213: 1293909033082762999
+    second: ugh_transparent_26
+  - first:
+      213: -1627367223969301242
+    second: ugh_transparent_27
+  - first:
+      213: -4137671459398328911
+    second: ugh_transparent_28
+  - first:
+      213: -5208486838650854141
+    second: ugh_transparent_29
+  - first:
+      213: -3310182776795126989
+    second: ugh_transparent_30
+  - first:
+      213: 9091877342672707407
+    second: ugh_transparent_31
+  - first:
+      213: 5264078270815551920
+    second: ugh_transparent_32
+  - first:
+      213: 5038700612081766762
+    second: ugh_transparent_33
+  - first:
+      213: -33336453770646092
+    second: ugh_transparent_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ugh_transparent_0
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1395
+        width: 83
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff051d5aa6fe5f090800000000000000
+      internalID: -8001225921626287873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_1
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1395
+        width: 83
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e7acbd97b87b400800000000000000
+      internalID: 339893652384546404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_2
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1395
+        width: 85
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52c93cacb07a3660800000000000000
+      internalID: 7366324096163496538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_3
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1267
+        width: 79
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191c6a0c42ff0fb10800000000000000
+      internalID: 2013389566750671249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_4
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1267
+        width: 77
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac36985794bb3b10800000000000000
+      internalID: 1962360624769285295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_5
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1266
+        width: 82
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867dc792991db3370800000000000000
+      internalID: 8303460793743890280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_6
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1137
+        width: 95
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08e849562d8886e0800000000000000
+      internalID: -1835061652307253237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_7
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 1142
+        width: 92
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c69e76a038738ef0800000000000000
+      internalID: -107109815779682620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_8
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1138
+        width: 89
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d876890d68b413a30800000000000000
+      internalID: 4193215770455992205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 898
+        width: 82
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e36d20d47f1f8940800000000000000
+      internalID: 5300489873007666150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_10
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 1016
+        width: 83
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c08a6406ef083200800000000000000
+      internalID: 159895267362635972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_11
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1016
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f29a6bb2630155b0800000000000000
+      internalID: -5381516357145029896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_12
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 902
+        width: 75
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f51b274083f2de50800000000000000
+      internalID: 6832791316949833200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_13
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 897
+        width: 76
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575779c42e07163e0800000000000000
+      internalID: -2062243037109062283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_14
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 778
+        width: 81
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a92dca9377fe4410800000000000000
+      internalID: 1463379004832426408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_15
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 785
+        width: 82
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b01c495204ecceb0800000000000000
+      internalID: -4698129612515045195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_16
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 777
+        width: 83
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef20cbd476698290800000000000000
+      internalID: -7887660620273668125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_17
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 667
+        width: 78
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ec4577d14bff8d0800000000000000
+      internalID: -2810329603806802285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_18
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 664
+        width: 75
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72a66f94d3ed0de0800000000000000
+      internalID: -1365184609676516739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_19
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 661
+        width: 75
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263fe6dd3b9d4c9c0800000000000000
+      internalID: -3907759210113338526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_20
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 539
+        width: 78
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6683eca16e28b2fd0800000000000000
+      internalID: -2365653254449252250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 539
+        width: 78
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbea2e1eb8a71a70800000000000000
+      internalID: 8797685931594935295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_22
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 536
+        width: 77
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0682f24f0a66aa90800000000000000
+      internalID: -7303033131954436597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_23
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 415
+        width: 81
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f455289e4fc5bc0800000000000000
+      internalID: -3792887502401614012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_24
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 413
+        width: 76
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a228bf31b3e29a4a0800000000000000
+      internalID: -6581678549152071126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_25
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 412
+        width: 76
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64400f4bcb4fa0a0800000000000000
+      internalID: -6868187570140855187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_26
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 289
+        width: 83
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f631900963e4f110800000000000000
+      internalID: 1293909033082762999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_27
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 289
+        width: 82
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d3238c12e6a69e0800000000000000
+      internalID: -1627367223969301242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_28
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 287
+        width: 83
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd5a41eab90496c0800000000000000
+      internalID: -4137671459398328911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_29
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 163
+        width: 80
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3052be4e0dcb7b7b0800000000000000
+      internalID: -5208486838650854141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_30
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 161
+        width: 82
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333a2877d4edf02d0800000000000000
+      internalID: -3310182776795126989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_31
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 161
+        width: 81
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fdd67b546dc2e70800000000000000
+      internalID: 9091877342672707407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_32
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 39
+        width: 80
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b140d90c43cd0940800000000000000
+      internalID: 5264078270815551920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_33
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 41
+        width: 78
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a615da0b28f0de540800000000000000
+      internalID: 5038700612081766762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ugh_transparent_34
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 37
+        width: 78
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdede20ca0998ff0800000000000000
+      internalID: -33336453770646092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ugh_transparent_0: -8001225921626287873
+      ugh_transparent_1: 339893652384546404
+      ugh_transparent_10: 159895267362635972
+      ugh_transparent_11: -5381516357145029896
+      ugh_transparent_12: 6832791316949833200
+      ugh_transparent_13: -2062243037109062283
+      ugh_transparent_14: 1463379004832426408
+      ugh_transparent_15: -4698129612515045195
+      ugh_transparent_16: -7887660620273668125
+      ugh_transparent_17: -2810329603806802285
+      ugh_transparent_18: -1365184609676516739
+      ugh_transparent_19: -3907759210113338526
+      ugh_transparent_2: 7366324096163496538
+      ugh_transparent_20: -2365653254449252250
+      ugh_transparent_21: 8797685931594935295
+      ugh_transparent_22: -7303033131954436597
+      ugh_transparent_23: -3792887502401614012
+      ugh_transparent_24: -6581678549152071126
+      ugh_transparent_25: -6868187570140855187
+      ugh_transparent_26: 1293909033082762999
+      ugh_transparent_27: -1627367223969301242
+      ugh_transparent_28: -4137671459398328911
+      ugh_transparent_29: -5208486838650854141
+      ugh_transparent_3: 2013389566750671249
+      ugh_transparent_30: -3310182776795126989
+      ugh_transparent_31: 9091877342672707407
+      ugh_transparent_32: 5264078270815551920
+      ugh_transparent_33: 5038700612081766762
+      ugh_transparent_34: -33336453770646092
+      ugh_transparent_4: 1962360624769285295
+      ugh_transparent_5: 8303460793743890280
+      ugh_transparent_6: -1835061652307253237
+      ugh_transparent_7: -107109815779682620
+      ugh_transparent_8: 4193215770455992205
+      ugh_transparent_9: 5300489873007666150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

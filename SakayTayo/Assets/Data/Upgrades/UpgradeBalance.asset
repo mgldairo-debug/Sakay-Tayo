@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b03f96e8923f61c409a9f9e728e6c9cc, type: 3}
+  m_Name: UpgradeBalance
+  m_EditorClassIdentifier: Assembly-CSharp::SakayTayo.Vehicle.UpgradeBalanceData
+  speed:
+  - stat: 0
+    percentPerPoint: 0.04
+  - stat: 1
+    percentPerPoint: 0.05
+  handling:
+  - stat: 9
+    percentPerPoint: 0.08
+  - stat: 6
+    percentPerPoint: 0.04
+  brakes:
+  - stat: 2
+    percentPerPoint: 0.06

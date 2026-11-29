@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 44e41cd5f16bac64ab1e7f44137cfb63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6901472426824077281
+    second: StreetSigns_0
+  - first:
+      213: -1097771400092139149
+    second: StreetSigns_1
+  - first:
+      213: 4639497336239295186
+    second: StreetSigns_2
+  - first:
+      213: -5555825063772846080
+    second: StreetSigns_3
+  - first:
+      213: -1048639566635650480
+    second: StreetSigns_4
+  - first:
+      213: -3411081139147040267
+    second: StreetSigns_5
+  - first:
+      213: 2364694015512927546
+    second: StreetSigns_6
+  - first:
+      213: -5985669432830868903
+    second: StreetSigns_7
+  - first:
+      213: 6615075599560823843
+    second: StreetSigns_8
+  - first:
+      213: -2509594194687666994
+    second: StreetSigns_9
+  - first:
+      213: 6029497832236230558
+    second: StreetSigns_10
+  - first:
+      213: -6826123930087640849
+    second: StreetSigns_11
+  - first:
+      213: -9022378548391459604
+    second: StreetSigns_12
+  - first:
+      213: -1061034522649339100
+    second: StreetSigns_13
+  - first:
+      213: -8476781895298672191
+    second: StreetSigns_14
+  - first:
+      213: 8154863618258310035
+    second: StreetSigns_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StreetSigns_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 830
+        width: 165
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f107ff3b46b0930a0800000000000000
+      internalID: -6901472426824077281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_1
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 830
+        width: 211
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371cce45abee3c0f0800000000000000
+      internalID: -1097771400092139149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_2
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 830
+        width: 156
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da0ae60f3ec26040800000000000000
+      internalID: 4639497336239295186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_3
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 828
+        width: 174
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0088b9f5a8eb5e2b0800000000000000
+      internalID: -5555825063772846080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_4
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 466
+        width: 236
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052334dbedb7271f0800000000000000
+      internalID: -1048639566635650480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_5
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 719
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f91b11d6c769a0d0800000000000000
+      internalID: -3411081139147040267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_6
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 450
+        width: 143
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dd32dada411d020800000000000000
+      internalID: 2364694015512927546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_7
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 450
+        width: 139
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952c3314d51aeeca0800000000000000
+      internalID: -5985669432830868903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_8
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 446
+        width: 244
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3245d2aa5387dcb50800000000000000
+      internalID: 6615075599560823843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_9
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 461
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4524750612c2dd0800000000000000
+      internalID: -2509594194687666994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_10
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 455
+        width: 282
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97ad6035541da350800000000000000
+      internalID: 6029497832236230558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_11
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 454
+        width: 56
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe03552b37cb441a0800000000000000
+      internalID: -6826123930087640849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_12
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 77
+        width: 123
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4c50a43821ac280800000000000000
+      internalID: -9022378548391459604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_13
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 78
+        width: 119
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b5f0729b27641f0800000000000000
+      internalID: -1061034522649339100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_14
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 78
+        width: 118
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9924437cb6c5a80800000000000000
+      internalID: -8476781895298672191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StreetSigns_15
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 78
+        width: 195
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3931b062145eb2170800000000000000
+      internalID: 8154863618258310035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StreetSigns_0: -6901472426824077281
+      StreetSigns_1: -1097771400092139149
+      StreetSigns_10: 6029497832236230558
+      StreetSigns_11: -6826123930087640849
+      StreetSigns_12: -9022378548391459604
+      StreetSigns_13: -1061034522649339100
+      StreetSigns_14: -8476781895298672191
+      StreetSigns_15: 8154863618258310035
+      StreetSigns_2: 4639497336239295186
+      StreetSigns_3: -5555825063772846080
+      StreetSigns_4: -1048639566635650480
+      StreetSigns_5: -3411081139147040267
+      StreetSigns_6: 2364694015512927546
+      StreetSigns_7: -5985669432830868903
+      StreetSigns_8: 6615075599560823843
+      StreetSigns_9: -2509594194687666994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

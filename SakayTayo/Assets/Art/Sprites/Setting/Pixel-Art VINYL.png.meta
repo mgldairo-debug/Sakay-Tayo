@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 8be036ed66e7e3142b074e80e66b95b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2927301168416997115
+    second: Pixel-Art VINYL_0
+  - first:
+      213: -8090311597001175054
+    second: Pixel-Art VINYL_1
+  - first:
+      213: -2197844514680051294
+    second: Pixel-Art VINYL_2
+  - first:
+      213: -8042464871411478447
+    second: Pixel-Art VINYL_3
+  - first:
+      213: 1739884232285870482
+    second: Pixel-Art VINYL_4
+  - first:
+      213: -7866161846387100066
+    second: Pixel-Art VINYL_5
+  - first:
+      213: 3975536596551299229
+    second: Pixel-Art VINYL_6
+  - first:
+      213: 8534384991147720485
+    second: Pixel-Art VINYL_7
+  - first:
+      213: -2529357874859886437
+    second: Pixel-Art VINYL_8
+  - first:
+      213: -8167964163743849297
+    second: Pixel-Art VINYL_9
+  - first:
+      213: -7931046422343239207
+    second: Pixel-Art VINYL_10
+  - first:
+      213: -3188736851795323889
+    second: Pixel-Art VINYL_11
+  - first:
+      213: -4706782923733189548
+    second: Pixel-Art VINYL_12
+  - first:
+      213: 2489334816439780311
+    second: Pixel-Art VINYL_13
+  - first:
+      213: -4033870500359977278
+    second: Pixel-Art VINYL_14
+  - first:
+      213: -8503661469405590609
+    second: Pixel-Art VINYL_15
+  - first:
+      213: 3086880703451210007
+    second: Pixel-Art VINYL_16
+  - first:
+      213: 8095584480641216559
+    second: Pixel-Art VINYL_17
+  - first:
+      213: 2582276829635974149
+    second: Pixel-Art VINYL_18
+  - first:
+      213: -8642326437048035131
+    second: Pixel-Art VINYL_19
+  - first:
+      213: 1121101584141357822
+    second: Pixel-Art VINYL_20
+  - first:
+      213: 8627604104505331233
+    second: Pixel-Art VINYL_21
+  - first:
+      213: 8419018801316730296
+    second: Pixel-Art VINYL_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 1735
+        height: 816
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5014be9c8132067d0800000000000000
+      internalID: -2927301168416997115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_1
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 793
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff8582877079bf80800000000000000
+      internalID: -8090311597001175054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_2
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 797
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a964fefe00bf71e0800000000000000
+      internalID: -2197844514680051294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 791
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15016fc6fcc636090800000000000000
+      internalID: -8042464871411478447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_4
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 797
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299d3bfad7f452810800000000000000
+      internalID: 1739884232285870482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_5
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 743
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56bd583a77c5d290800000000000000
+      internalID: -7866161846387100066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_6
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 145
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d907105a871fb2730800000000000000
+      internalID: 3975536596551299229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_7
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 114
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ff8cdaee9307670800000000000000
+      internalID: 8534384991147720485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_8
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 112
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98b327f96ae5ecd0800000000000000
+      internalID: -2529357874859886437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_9
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 86
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa46de96edf85ae80800000000000000
+      internalID: -8167964163743849297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_10
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d93913ac434fe190800000000000000
+      internalID: -7931046422343239207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_11
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 65
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04da8a5ab45fb3d0800000000000000
+      internalID: -3188736851795323889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_12
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c32045ed52eaeb0800000000000000
+      internalID: -4706782923733189548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_13
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 63
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3c7e493d4eb8220800000000000000
+      internalID: 2489334816439780311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_14
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 61
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6cd1cf620d408c0800000000000000
+      internalID: -4033870500359977278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_15
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 47
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab47e9a2fcecf980800000000000000
+      internalID: -8503661469405590609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_16
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 31
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711a73115adc6da20800000000000000
+      internalID: 3086880703451210007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_17
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20f8c1613b495070800000000000000
+      internalID: 8095584480641216559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_18
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 37
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5049c26581716d320800000000000000
+      internalID: 2582276829635974149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_19
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 39
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8d8cef4e9401880800000000000000
+      internalID: -8642326437048035131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_20
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef29fdf63f3fe8f00800000000000000
+      internalID: 1121101584141357822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_21
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e0eb7d8386bb770800000000000000
+      internalID: 8627604104505331233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art VINYL_22
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 21
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b591d17efc56d470800000000000000
+      internalID: 8419018801316730296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel-Art VINYL_0: -2927301168416997115
+      Pixel-Art VINYL_1: -8090311597001175054
+      Pixel-Art VINYL_10: -7931046422343239207
+      Pixel-Art VINYL_11: -3188736851795323889
+      Pixel-Art VINYL_12: -4706782923733189548
+      Pixel-Art VINYL_13: 2489334816439780311
+      Pixel-Art VINYL_14: -4033870500359977278
+      Pixel-Art VINYL_15: -8503661469405590609
+      Pixel-Art VINYL_16: 3086880703451210007
+      Pixel-Art VINYL_17: 8095584480641216559
+      Pixel-Art VINYL_18: 2582276829635974149
+      Pixel-Art VINYL_19: -8642326437048035131
+      Pixel-Art VINYL_2: -2197844514680051294
+      Pixel-Art VINYL_20: 1121101584141357822
+      Pixel-Art VINYL_21: 8627604104505331233
+      Pixel-Art VINYL_22: 8419018801316730296
+      Pixel-Art VINYL_3: -8042464871411478447
+      Pixel-Art VINYL_4: 1739884232285870482
+      Pixel-Art VINYL_5: -7866161846387100066
+      Pixel-Art VINYL_6: 3975536596551299229
+      Pixel-Art VINYL_7: 8534384991147720485
+      Pixel-Art VINYL_8: -2529357874859886437
+      Pixel-Art VINYL_9: -8167964163743849297
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

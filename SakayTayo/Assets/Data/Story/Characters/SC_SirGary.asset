@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0181625d7eeb7ec438329416f93fa3f6, type: 3}
+  m_Name: SC_SirGary
+  m_EditorClassIdentifier: Assembly-CSharp::StoryCharacter
+  displayName: Sir Gary
+  portrait: {fileID: 0}
+  worldSprite: {fileID: 0}
+  conversations:
+  - label: Ch2 D3 Pickup
+    moment: 0
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: Pa-park, boss. Teka lang, may tinitingnan lang ako sa phone.
+    - speakerOverride: Del
+      text: Sige po, Sir. Ingat po sa phone, baka mahulog.
+  - label: Ch2 D3 Dropoff
+    moment: 2
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: "Maganda raw ang laro ngayon sa app na \u2019to. Ah, wala. Salamat, boss."
+    - speakerOverride: Del
+      text: Ingat po diyan, Sir. Matamis lang sa umpisa ang ganyan.

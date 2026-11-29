@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4694409021955652592
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1551368822953172134}
+  - component: {fileID: 8743666689144511462}
+  m_Layer: 0
+  m_Name: TrafficManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1551368822953172134
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4694409021955652592}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -342.39307, y: 34.07826, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8743666689144511462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4694409021955652592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95d456b97a2fef3468ec0d67a3a70136, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SakayTayo.Traffic.TrafficSpawner
+  carSprites:
+  - {fileID: 6947908207949566423, guid: df054852473fac8418042c75f1892319, type: 3}
+  - {fileID: -592538902078482287, guid: df054852473fac8418042c75f1892319, type: 3}
+  - {fileID: -931598462713293962, guid: df054852473fac8418042c75f1892319, type: 3}
+  - {fileID: -6902476039500356962, guid: df054852473fac8418042c75f1892319, type: 3}
+  player: {fileID: 0}
+  viewCamera: {fileID: 0}
+  maxCars: 3
+  spawnInterval: 1.5
+  spawnsPerTick: 2
+  carsPer100Units: 6
+  minLaneGap: 9
+  colorAvoidDistance: 25
+  minSpeed: 1.5
+  maxSpeed: 3.5
+  hitStopSeconds: 3
+  acceleration: 1.5
+  sortingOrder: 1
+  spawnPadding: 2
+  spawnBand: 12
+  despawnExtra: 8
+  aheadExtraDistance: 18
+  behindSkipChance: 0.7

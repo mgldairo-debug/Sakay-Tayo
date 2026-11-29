@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0181625d7eeb7ec438329416f93fa3f6, type: 3}
+  m_Name: SC_Jhomar
+  m_EditorClassIdentifier: Assembly-CSharp::StoryCharacter
+  displayName: Jhomar
+  portrait: {fileID: 0}
+  conversations:
+  - label: Ch1
+    moment: 0
+    fromChapter: 1
+    lines:
+    - speakerOverride: 
+      text: "Kuya, sa school po. Ma-late na naman ako, sermon na naman \u2019yon."
+    - speakerOverride: Del
+      text: Sakay na, bata. Aabot tayo, kapit lang.
+  - label: Ch1
+    moment: 2
+    fromChapter: 1
+    lines:
+    - speakerOverride: 
+      text: Thank you po, kuya! Ang bait niyo naman.
+  - label: Ch2
+    moment: 0
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: Kuya, ikaw ulit! Libre mo na ako ha.
+    - speakerOverride: Del
+      text: Libre? Sakay na nga, bata.
+  - label: Ch2
+    moment: 2
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: Salamat po! Pag lumaki ako, ililibre kita ng pamasahe.
+    - speakerOverride: Del
+      text: "Aabangan ko \u2019yan. Mag-aral ka muna."

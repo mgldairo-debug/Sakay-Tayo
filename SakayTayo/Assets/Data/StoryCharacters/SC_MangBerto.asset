@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0181625d7eeb7ec438329416f93fa3f6, type: 3}
+  m_Name: SC_MangBerto
+  m_EditorClassIdentifier: Assembly-CSharp::StoryCharacter
+  displayName: Mang Berto
+  portrait: {fileID: 0}
+  conversations:
+  - label: 
+    moment: 0
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: Pare, pa-palengke. Ang bigat ng buhat ko kanina, sakay na ako.
+    - speakerOverride: Del
+      text: Sakay na, pare. Ako na ang bahala sa biyahe.
+  - label: 
+    moment: 2
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: Salamat, pare. Malaking bagay ang ganitong sakay sa buong araw.

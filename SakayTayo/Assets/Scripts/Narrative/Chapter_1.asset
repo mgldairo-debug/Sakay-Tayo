@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d25065f4c4e1748a216fc0fe0d6fcb, type: 3}
+  m_Name: Chapter_1
+  m_EditorClassIdentifier: Assembly-CSharp::SakayTayo.Story.ChapterData
+  chapterId: ch1_talo
+  displayName: Talo
+  summary: 
+  upgradesUnlocked: 0
+  days:
+  - title: Day
+    goalPesos: 0
+    minPassengers: 3
+    timeLimitSeconds: 300
+    scriptedPassengerIds: []
+    eventIds: []
+    openingBeats:
+    - character: {fileID: 11400000, guid: c293f3c584326f247a4d6bb1b8f8c738, type: 2}
+      conversation: 
+      giftUpgrade: {fileID: 11400000, guid: 04318a36d1f562a408f1cf9f50899a18, type: 2}
+    rides:
+    - title: Aling Nena -> Market
+      id: ch1_talo_d1_r1
+      character: {fileID: 11400000, guid: 701c269e951334e4a96bf9c587c7c7dc, type: 2}
+      destination: Market
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 30
+      tip: 0
+    - title: Jhomar -> School
+      id: ch1_talo_d1_r2
+      character: {fileID: 11400000, guid: 731f3dc0319ba6043b6404a4672dda64, type: 2}
+      destination: School
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 30
+      tip: 0
+    - title: Manang Luz -> Church
+      id: ch1_talo_d1_r3
+      character: {fileID: 11400000, guid: e5b33e34481a4654782898b2a43ffb9a, type: 2}
+      destination: Church
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 30
+      tip: 0

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f472f85df3c6e6549b25e4afadeb0816, type: 3}
+  m_Name: UpgradeCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::SakayTayo.Vehicle.UpgradeCatalog
+  upgrades:
+  - {fileID: 11400000, guid: 2698626d060994f409b9eb4704678f42, type: 2}
+  - {fileID: 11400000, guid: 04318a36d1f562a408f1cf9f50899a18, type: 2}
+  - {fileID: 11400000, guid: 0fb640082e9c7624eb91d00a2a111665, type: 2}
+  - {fileID: 11400000, guid: 52db1246f996c924d9b3e8a60758d30d, type: 2}
+  - {fileID: 11400000, guid: ee90f9e4c878ec04bbdd414c98e4861d, type: 2}
+  - {fileID: 11400000, guid: cf147992669d1b24383de576846f8bbd, type: 2}
+  - {fileID: 11400000, guid: d72afc226d788cc42ace5b5bce7e0451, type: 2}

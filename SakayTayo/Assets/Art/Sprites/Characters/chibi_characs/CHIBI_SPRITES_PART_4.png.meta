@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 39a93a41fbc6aa24bae93a8ba4255a58
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3637062598938060985
+    second: CHIBI_SPRITES_PART_4_0
+  - first:
+      213: 1263771893175009791
+    second: CHIBI_SPRITES_PART_4_1
+  - first:
+      213: 8567076228074996212
+    second: CHIBI_SPRITES_PART_4_2
+  - first:
+      213: -5877945673958338938
+    second: CHIBI_SPRITES_PART_4_3
+  - first:
+      213: 7768560038421116394
+    second: CHIBI_SPRITES_PART_4_4
+  - first:
+      213: -7089496895079020134
+    second: CHIBI_SPRITES_PART_4_5
+  - first:
+      213: -6224316697889422252
+    second: CHIBI_SPRITES_PART_4_6
+  - first:
+      213: 9064496857448092448
+    second: CHIBI_SPRITES_PART_4_7
+  - first:
+      213: -6871635349825889513
+    second: CHIBI_SPRITES_PART_4_8
+  - first:
+      213: -8206401426760151319
+    second: CHIBI_SPRITES_PART_4_9
+  - first:
+      213: 6470978960751291840
+    second: CHIBI_SPRITES_PART_4_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 843
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747107416de868dc0800000000000000
+      internalID: -3637062598938060985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 0
+        width: 164
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1c1d157d1d98110800000000000000
+      internalID: 1263771893175009791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_2
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 0
+        width: 142
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f18a1a607e54e670800000000000000
+      internalID: 8567076228074996212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_3
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 228
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e4bae5d875d6ea0800000000000000
+      internalID: -5877945673958338938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_4
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 160
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5b26202387fcb60800000000000000
+      internalID: 7768560038421116394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_5
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 0
+        width: 572
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99849cb22c0d9d90800000000000000
+      internalID: -7089496895079020134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 461
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454c4cce0f8ce99a0800000000000000
+      internalID: -6224316697889422252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_7
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 455
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02396d7bddf8bcd70800000000000000
+      internalID: 9064496857448092448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_8
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 429
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b5c9b8e0c03a0a0800000000000000
+      internalID: -6871635349825889513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_9
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 271
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eec3b9b1610d1e80800000000000000
+      internalID: -8206401426760151319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CHIBI_SPRITES_PART_4_10
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 173
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd6b9084198dc950800000000000000
+      internalID: 6470978960751291840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CHIBI_SPRITES_PART_4_0: -3637062598938060985
+      CHIBI_SPRITES_PART_4_1: 1263771893175009791
+      CHIBI_SPRITES_PART_4_10: 6470978960751291840
+      CHIBI_SPRITES_PART_4_2: 8567076228074996212
+      CHIBI_SPRITES_PART_4_3: -5877945673958338938
+      CHIBI_SPRITES_PART_4_4: 7768560038421116394
+      CHIBI_SPRITES_PART_4_5: -7089496895079020134
+      CHIBI_SPRITES_PART_4_6: -6224316697889422252
+      CHIBI_SPRITES_PART_4_7: 9064496857448092448
+      CHIBI_SPRITES_PART_4_8: -6871635349825889513
+      CHIBI_SPRITES_PART_4_9: -8206401426760151319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

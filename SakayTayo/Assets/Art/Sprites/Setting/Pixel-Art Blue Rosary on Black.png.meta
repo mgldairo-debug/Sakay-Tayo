@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 8bd823b76ee71b743ac7c4db0d041811
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3244365657152253465
+    second: Pixel-Art Blue Rosary on Black_0
+  - first:
+      213: -776722099304667569
+    second: Pixel-Art Blue Rosary on Black_1
+  - first:
+      213: 8283781712202463172
+    second: Pixel-Art Blue Rosary on Black_2
+  - first:
+      213: 8002908449113213107
+    second: Pixel-Art Blue Rosary on Black_3
+  - first:
+      213: 5265803557384385163
+    second: Pixel-Art Blue Rosary on Black_4
+  - first:
+      213: 9090668757058715995
+    second: Pixel-Art Blue Rosary on Black_5
+  - first:
+      213: 1038893734955837374
+    second: Pixel-Art Blue Rosary on Black_6
+  - first:
+      213: -9151746886337438865
+    second: Pixel-Art Blue Rosary on Black_7
+  - first:
+      213: -507050563351016221
+    second: Pixel-Art Blue Rosary on Black_8
+  - first:
+      213: -987154753745359630
+    second: Pixel-Art Blue Rosary on Black_9
+  - first:
+      213: -4524672686560242531
+    second: Pixel-Art Blue Rosary on Black_10
+  - first:
+      213: -7213951779965835704
+    second: Pixel-Art Blue Rosary on Black_11
+  - first:
+      213: 7525474364565022323
+    second: Pixel-Art Blue Rosary on Black_12
+  - first:
+      213: -6397648685724755376
+    second: Pixel-Art Blue Rosary on Black_13
+  - first:
+      213: 3263376438138197560
+    second: Pixel-Art Blue Rosary on Black_14
+  - first:
+      213: -4534569946119849704
+    second: Pixel-Art Blue Rosary on Black_15
+  - first:
+      213: -6131969258378232636
+    second: Pixel-Art Blue Rosary on Black_16
+  - first:
+      213: 8663583476961195747
+    second: Pixel-Art Blue Rosary on Black_17
+  - first:
+      213: -3322040211894145626
+    second: Pixel-Art Blue Rosary on Black_18
+  - first:
+      213: 3379479528904089863
+    second: Pixel-Art Blue Rosary on Black_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_0
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 679
+        width: 341
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e196fbcf92b9f2d0800000000000000
+      internalID: -3244365657152253465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 835
+        height: 996
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46efbdad578835f0800000000000000
+      internalID: -776722099304667569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_2
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 847
+        width: 411
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c774b0f397e5f270800000000000000
+      internalID: 8283781712202463172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_3
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 951
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b88d5f45da001f60800000000000000
+      internalID: 8002908449113213107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_4
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 934
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8272ee9f64e31940800000000000000
+      internalID: 5265803557384385163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_5
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 855
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b510a33f11b882e70800000000000000
+      internalID: 9090668757058715995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_6
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 849
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7eb6ff854ea6e00800000000000000
+      internalID: 1038893734955837374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_7
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 369
+        width: 235
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bd195e1b67ef080800000000000000
+      internalID: -9151746886337438865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 471
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec0d48f23896f8f0800000000000000
+      internalID: -507050563351016221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 455
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc6bac4bfbec42f0800000000000000
+      internalID: -987154753745359630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_10
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 450
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d941aa01a222531c0800000000000000
+      internalID: -4524672686560242531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_11
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 544
+        width: 114
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846e658c315e2eb90800000000000000
+      internalID: -7213951779965835704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_12
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 574
+        width: 79
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376e43a101bdf6860800000000000000
+      internalID: 7525474364565022323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_13
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 685
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a91a1aa6cf637a0800000000000000
+      internalID: -6397648685724755376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_14
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 455
+        width: 219
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8365b939497d94d20800000000000000
+      internalID: 3263376438138197560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_15
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 415
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8193d50c8a8f111c0800000000000000
+      internalID: -4534569946119849704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_16
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 423
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccffb4b27ed6eaa0800000000000000
+      internalID: -6131969258378232636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 417
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6373a454b3b3870800000000000000
+      internalID: 8663583476961195747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_18
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 55
+        width: 383
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad6c78370eb5e1d0800000000000000
+      internalID: -3322040211894145626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art Blue Rosary on Black_19
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 337
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701680ee9b256ee20800000000000000
+      internalID: 3379479528904089863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel-Art Blue Rosary on Black_0: -3244365657152253465
+      Pixel-Art Blue Rosary on Black_1: -776722099304667569
+      Pixel-Art Blue Rosary on Black_10: -4524672686560242531
+      Pixel-Art Blue Rosary on Black_11: -7213951779965835704
+      Pixel-Art Blue Rosary on Black_12: 7525474364565022323
+      Pixel-Art Blue Rosary on Black_13: -6397648685724755376
+      Pixel-Art Blue Rosary on Black_14: 3263376438138197560
+      Pixel-Art Blue Rosary on Black_15: -4534569946119849704
+      Pixel-Art Blue Rosary on Black_16: -6131969258378232636
+      Pixel-Art Blue Rosary on Black_17: 8663583476961195747
+      Pixel-Art Blue Rosary on Black_18: -3322040211894145626
+      Pixel-Art Blue Rosary on Black_19: 3379479528904089863
+      Pixel-Art Blue Rosary on Black_2: 8283781712202463172
+      Pixel-Art Blue Rosary on Black_3: 8002908449113213107
+      Pixel-Art Blue Rosary on Black_4: 5265803557384385163
+      Pixel-Art Blue Rosary on Black_5: 9090668757058715995
+      Pixel-Art Blue Rosary on Black_6: 1038893734955837374
+      Pixel-Art Blue Rosary on Black_7: -9151746886337438865
+      Pixel-Art Blue Rosary on Black_8: -507050563351016221
+      Pixel-Art Blue Rosary on Black_9: -987154753745359630
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

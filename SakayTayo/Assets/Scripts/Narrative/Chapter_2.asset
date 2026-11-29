@@ -1,0 +1,172 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18d25065f4c4e1748a216fc0fe0d6fcb, type: 3}
+  m_Name: Chapter_2
+  m_EditorClassIdentifier: Assembly-CSharp::SakayTayo.Story.ChapterData
+  chapterId: ch2_pasada
+  displayName: Pasada
+  summary: 
+  upgradesUnlocked: 1
+  days:
+  - title: Day 1
+    goalPesos: 150
+    minPassengers: 4
+    timeLimitSeconds: 270
+    scriptedPassengerIds: []
+    eventIds: []
+    openingBeats: []
+    rides:
+    - title: Mang Berto -> Market
+      id: ch2_pasada_d1_r1
+      character: {fileID: 11400000, guid: 821c5db61892a074a8052e4e09329dbe, type: 2}
+      destination: Market
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Teacher Cora -> School
+      id: ch2_pasada_d1_r2
+      character: {fileID: 11400000, guid: a3c05b969ea77e446ab263c599d08e6d, type: 2}
+      destination: School
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Ate Lorna -> Park
+      id: ch2_pasada_d1_r3
+      character: {fileID: 11400000, guid: 03683ddb825ab424eb9d9b8a444a1325, type: 2}
+      destination: Park
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Mang Isko -> PoliceStation
+      id: ch2_pasada_d1_r4
+      character: {fileID: 11400000, guid: 333ea33a544ecc3459207635717900b3, type: 2}
+      destination: PoliceStation
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+  - title: Day 2
+    goalPesos: 175
+    minPassengers: 5
+    timeLimitSeconds: 270
+    scriptedPassengerIds: []
+    eventIds: []
+    openingBeats: []
+    rides:
+    - title: Bryan -> School
+      id: ch2_pasada_d2_r1
+      character: {fileID: 11400000, guid: be331c6dd0ebdb34db7f72b81c046ba7, type: 2}
+      destination: School
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Aling Nena -> Market
+      id: ch2_pasada_d2_r2
+      character: {fileID: 11400000, guid: 701c269e951334e4a96bf9c587c7c7dc, type: 2}
+      destination: Market
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Ate Mylene -> School
+      id: ch2_pasada_d2_r3
+      character: {fileID: 11400000, guid: b8e017c141e4b31448e72d1b685dabee, type: 2}
+      destination: School
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Ate Grace -> Park
+      id: ch2_pasada_d2_r4
+      character: {fileID: 11400000, guid: 6a98f1c78712de5438b3ae16f6a33951, type: 2}
+      destination: Park
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+    - title: Jhomar -> School
+      id: ch2_pasada_d2_r5
+      character: {fileID: 11400000, guid: 731f3dc0319ba6043b6404a4672dda64, type: 2}
+      destination: School
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 40
+      tip: 0
+  - title: Day 3
+    goalPesos: 200
+    minPassengers: 5
+    timeLimitSeconds: 240
+    scriptedPassengerIds: []
+    eventIds: []
+    openingBeats:
+    - character: {fileID: 11400000, guid: 4feb51c81786ef14dacde5d8de81ac53, type: 2}
+      conversation: 
+      giftUpgrade: {fileID: 0}
+    rides:
+    - title: Tatay Dencio -> BasketballCourt
+      id: ch2_pasada_d3_r1
+      character: {fileID: 11400000, guid: 68d797939e1837141808ead61350683b, type: 2}
+      destination: BasketballCourt
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 45
+      tip: 0
+    - title: Kuya Rey -> PoliceStation
+      id: ch2_pasada_d3_r2
+      character: {fileID: 11400000, guid: 6b8c11d5f914e864ab2441a0d95120a8, type: 2}
+      destination: PoliceStation
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 45
+      tip: 0
+    - title: Sir Gary -> Park
+      id: ch2_pasada_d3_r3
+      character: {fileID: 11400000, guid: ee2d002b9ee36bb4ab4145ba171d2310, type: 2}
+      destination: Park
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 45
+      tip: 0
+    - title: Mang Berto -> Market
+      id: ch2_pasada_d3_r4
+      character: {fileID: 11400000, guid: 821c5db61892a074a8052e4e09329dbe, type: 2}
+      destination: Market
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 45
+      tip: 0
+    - title: Manang Luz -> Church
+      id: ch2_pasada_d3_r5
+      character: {fileID: 11400000, guid: e5b33e34481a4654782898b2a43ffb9a, type: 2}
+      destination: Church
+      pickupSpot: 
+      pickupConversation: 
+      dropoffConversation: 
+      fare: 45
+      tip: 0

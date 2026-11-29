@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0181625d7eeb7ec438329416f93fa3f6, type: 3}
+  m_Name: SC_AlingNena
+  m_EditorClassIdentifier: Assembly-CSharp::StoryCharacter
+  displayName: Aling Nena
+  portrait: {fileID: 0}
+  conversations:
+  - label: Palengke
+    moment: 0
+    fromChapter: 1
+    lines:
+    - speakerOverride: 
+      text: Iho, pa-palengke. Bilisan mo konti ha, baka maubusan ako ng pwesto.
+    - speakerOverride: Del
+      text: Sige po, Aling Nena. Kapit lang po kayo.
+  - label: PalengkeDrop
+    moment: 2
+    fromChapter: 1
+    lines:
+    - speakerOverride: 
+      text: Salamat, iho. Bago ka ba? Ingat sa kalsada, madulas pag umaga.
+    - speakerOverride: Del
+      text: Opo, bago pa po ako. Salamat po sa payo.
+  - label: Palengke2
+    moment: 0
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: Pa-palengke, iho. Mura raw ang itlog ngayon, baka maubusan.
+    - speakerOverride: Del
+      text: Sige po, Aling Nena. Maaga pa po, may itlog pa.
+  - label: PalengkeDrop2
+    moment: 0
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: "Suki ako sa tindahan ni Liza, iho. Matiyaga \u2019yang asawa mo."
+    - speakerOverride: Del
+      text: Opo, Aling Nena. Hindi ko po siya bibiguin.

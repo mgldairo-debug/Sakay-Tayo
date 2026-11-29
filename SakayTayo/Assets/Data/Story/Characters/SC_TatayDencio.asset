@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0181625d7eeb7ec438329416f93fa3f6, type: 3}
+  m_Name: SC_TatayDencio
+  m_EditorClassIdentifier: Assembly-CSharp::StoryCharacter
+  displayName: Tatay Dencio
+  portrait: {fileID: 0}
+  worldSprite: {fileID: 0}
+  conversations:
+  - label: Ch2 D3 Pickup
+    moment: 0
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: "Pa-basketball court, boss. Nandun ang mga kumpare ko. Basta \u2019wag
+        mo akong aayaing tumaya, tigil na ako."
+    - speakerOverride: Del
+      text: Hindi po ako magyayaya, Tay. Wala na po akong pang-taya.
+  - label: Ch2 D3 Dropoff
+    moment: 2
+    fromChapter: 2
+    lines:
+    - speakerOverride: 
+      text: "Dati, libo ang natatalo ko sa isang gabi. Ngayon barya na lang ang kita
+        ko, pero akin lahat \u2019to."
+    - speakerOverride: Del
+      text: Ganyan din po ako dati, Tay. Ang hirap pong bumawi.

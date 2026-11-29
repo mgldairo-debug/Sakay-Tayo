@@ -1,0 +1,728 @@
+fileFormatVersion: 2
+guid: 84cdcdfab6be0de4288ef3d51279ba0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2567059475515642044
+    second: Santo_Figurine_0
+  - first:
+      213: -6508338543434432232
+    second: Santo_Figurine_1
+  - first:
+      213: -4256701275269368935
+    second: Santo_Figurine_2
+  - first:
+      213: -7784217698559014564
+    second: Santo_Figurine_3
+  - first:
+      213: -4009266308011465216
+    second: Santo_Figurine_4
+  - first:
+      213: -5898748860724278483
+    second: Santo_Figurine_5
+  - first:
+      213: -8047574833192096482
+    second: Santo_Figurine_6
+  - first:
+      213: -7292290469490727646
+    second: Santo_Figurine_7
+  - first:
+      213: -2270859395608303261
+    second: Santo_Figurine_8
+  - first:
+      213: -4226483665679322912
+    second: Santo_Figurine_9
+  - first:
+      213: -4866670437075390769
+    second: Santo_Figurine_10
+  - first:
+      213: 4244016696658248366
+    second: Santo_Figurine_11
+  - first:
+      213: -4583592126783149559
+    second: Santo_Figurine_12
+  - first:
+      213: -2975931225750256592
+    second: Santo_Figurine_13
+  - first:
+      213: 1657470126471668803
+    second: Santo_Figurine_14
+  - first:
+      213: 7083238211541644999
+    second: Santo_Figurine_15
+  - first:
+      213: 9192478246977420561
+    second: Santo_Figurine_16
+  - first:
+      213: -1614227627433691141
+    second: Santo_Figurine_17
+  - first:
+      213: -6216795003668247371
+    second: Santo_Figurine_18
+  - first:
+      213: 1965937144250201443
+    second: Santo_Figurine_19
+  - first:
+      213: 8732155332053311669
+    second: Santo_Figurine_20
+  - first:
+      213: -6198401770529583655
+    second: Santo_Figurine_21
+  - first:
+      213: 8342051820789039882
+    second: Santo_Figurine_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Santo_Figurine_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 1067
+        height: 1412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0196bfdf600a320800000000000000
+      internalID: 2567059475515642044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1408
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8118b90d39cbda5a0800000000000000
+      internalID: -6508338543434432232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_2
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 665
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993fd9c3eb82de4c0800000000000000
+      internalID: -4256701275269368935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_3
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 666
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59c417ee37e8f390800000000000000
+      internalID: -7784217698559014564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_4
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 642
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006e80de8893c58c0800000000000000
+      internalID: -4009266308011465216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_5
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 653
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b0a410a2f632ea0800000000000000
+      internalID: -5898748860724278483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_6
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 609
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d263cb355415090800000000000000
+      internalID: -8047574833192096482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_7
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 632
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225e90744749cca90800000000000000
+      internalID: -7292290469490727646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_8
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 568
+        width: 56
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369a8e549694c70e0800000000000000
+      internalID: -2270859395608303261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_9
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 601
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0713abf738855c0800000000000000
+      internalID: -4226483665679322912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 618
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcee93fa50d167cb0800000000000000
+      internalID: -4866670437075390769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_11
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 514
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2442923b6c5ea30800000000000000
+      internalID: 4244016696658248366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_12
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 538
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a20dfde3fc360c0800000000000000
+      internalID: -4583592126783149559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_13
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 456
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034c92d315e53b6d0800000000000000
+      internalID: -2975931225750256592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_14
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 464
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3446a226c44800710800000000000000
+      internalID: 1657470126471668803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_15
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 439
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6b962ff97bc4260800000000000000
+      internalID: 7083238211541644999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_16
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 452
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d3894034e329f70800000000000000
+      internalID: 9192478246977420561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_17
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 453
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf77130868c1999e0800000000000000
+      internalID: -1614227627433691141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_18
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 419
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc4ee4d1e189b9a0800000000000000
+      internalID: -6216795003668247371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_19
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 276
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36577cdaa69684b10800000000000000
+      internalID: 1965937144250201443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_20
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 274
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b022927209de2970800000000000000
+      internalID: 8732155332053311669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd8e642e6adaf9a0800000000000000
+      internalID: -6198401770529583655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Santo_Figurine_22
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 152
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a030804deebe4c370800000000000000
+      internalID: 8342051820789039882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Santo_Figurine_0: 2567059475515642044
+      Santo_Figurine_1: -6508338543434432232
+      Santo_Figurine_10: -4866670437075390769
+      Santo_Figurine_11: 4244016696658248366
+      Santo_Figurine_12: -4583592126783149559
+      Santo_Figurine_13: -2975931225750256592
+      Santo_Figurine_14: 1657470126471668803
+      Santo_Figurine_15: 7083238211541644999
+      Santo_Figurine_16: 9192478246977420561
+      Santo_Figurine_17: -1614227627433691141
+      Santo_Figurine_18: -6216795003668247371
+      Santo_Figurine_19: 1965937144250201443
+      Santo_Figurine_2: -4256701275269368935
+      Santo_Figurine_20: 8732155332053311669
+      Santo_Figurine_21: -6198401770529583655
+      Santo_Figurine_22: 8342051820789039882
+      Santo_Figurine_3: -7784217698559014564
+      Santo_Figurine_4: -4009266308011465216
+      Santo_Figurine_5: -5898748860724278483
+      Santo_Figurine_6: -8047574833192096482
+      Santo_Figurine_7: -7292290469490727646
+      Santo_Figurine_8: -2270859395608303261
+      Santo_Figurine_9: -4226483665679322912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
